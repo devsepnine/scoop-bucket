@@ -18,13 +18,13 @@ scoop install hibi-ai
 
 ## Usage
 
-After installation, run:
+Search for Hibi in the Windows Start menu or run:
 
 ```powershell
 hibi
 ```
 
-For the terminal interface, run `hibi --tui`.
+For the terminal interface, run `hibi --tui`. After a successful upgrade the installer removes older Hibi versions with matching Scoop receipts.
 
 ## Packages
 
