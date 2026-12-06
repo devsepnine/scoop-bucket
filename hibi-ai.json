@@ -7,7 +7,7 @@
         "64bit": {
           "url": "https://github.com/devsepnine/hibi_ai/releases/download/v2.5.2/hibi-ai-2.5.2-windows.zip",
           "hash": "dc79cbc5ff51ce7fec1f4559b1c5de7be31486beb2d6a905e38570fe99624e70",
-          "extract_dir": "hibi-ai-2.5.1-windows"
+          "extract_dir": "hibi-ai-2.5.2-windows"
         }
     },
     "bin": [
